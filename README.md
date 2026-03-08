@@ -30,5 +30,5 @@ Optimizar las rutas y horarios del transporte público mediante el análisis de 
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [[https://github.com/tu-usuario/IA-Transporte-Bogota.git](https://github.com/Icha0921/IA-Transporte-Bogota.git)](https://github.com/tu-usuario/IA-Transporte-Bogota.git)
+   git clone [https://github.com/Icha0921/IA-Transporte-Bogota.git](https://github.com/tu-usuario/IA-Transporte-Bogota.git)
    cd IA-Transporte-Bogota
